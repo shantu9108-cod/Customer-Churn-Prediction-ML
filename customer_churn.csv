@@ -1,0 +1,25 @@
+tenure,MonthlyCharges,Contract,InternetService,TechSupport,PaperlessBilling,PaymentMethod,Churn
+2,89.5,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+5,75.2,Month-to-month,DSL,No,Yes,Mailed check,Yes
+8,95.1,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+12,80.0,One year,DSL,Yes,No,Bank transfer,No
+15,55.4,Two year,DSL,Yes,No,Credit card,No
+18,99.0,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+22,65.3,One year,No,No,No,Mailed check,No
+24,72.8,Two year,DSL,Yes,No,Credit card,No
+3,101.2,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+30,84.6,One year,Fiber optic,Yes,Yes,Bank transfer,No
+36,48.9,Two year,DSL,Yes,No,Credit card,No
+7,92.4,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+9,68.0,Month-to-month,DSL,No,Yes,Mailed check,Yes
+42,79.5,One year,Fiber optic,Yes,No,Bank transfer,No
+48,60.2,Two year,DSL,Yes,No,Credit card,No
+1,105.0,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+11,88.7,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+20,58.5,One year,No,Yes,No,Bank transfer,No
+27,76.3,One year,DSL,Yes,No,Credit card,No
+4,97.8,Month-to-month,Fiber optic,No,Yes,Electronic check,Yes
+32,69.9,Two year,DSL,Yes,No,Credit card,No
+14,82.1,Month-to-month,DSL,No,Yes,Mailed check,Yes
+54,45.0,Two year,No,Yes,No,Credit card,No
+60,90.2,Two year,Fiber optic,Yes,No,Bank transfer,No
